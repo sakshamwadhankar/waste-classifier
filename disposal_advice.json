@@ -1,0 +1,14 @@
+{
+  "battery": "HAZARDOUS / E-WASTE. Never put in the dustbin. Tape the terminals and give it to an e-waste collection point or battery shop.",
+  "biological": "WET WASTE (green bin). Compost it at home or give it to the wet-waste collection.",
+  "brown-glass": "DRY WASTE - recyclable glass. Rinse, keep separate, give to a scrap dealer (kabadiwala). Wrap broken glass in paper.",
+  "green-glass": "DRY WASTE - recyclable glass. Rinse, keep separate, give to a scrap dealer (kabadiwala). Wrap broken glass in paper.",
+  "white-glass": "DRY WASTE - recyclable glass. Rinse, keep separate, give to a scrap dealer (kabadiwala). Wrap broken glass in paper.",
+  "cardboard": "DRY WASTE - recyclable. Flatten the boxes, keep them dry, and sell or give to a scrap dealer.",
+  "clothes": "REUSE. Donate if wearable; otherwise give to textile recycling or reuse as cleaning cloth.",
+  "metal": "DRY WASTE - recyclable. Rinse cans and containers and sell to a scrap dealer.",
+  "paper": "DRY WASTE - recyclable. Keep it clean and dry. Oily or food-soiled paper goes to wet waste.",
+  "plastic": "DRY WASTE - recyclable. Rinse, flatten bottles, and put in the dry-waste (blue) bin.",
+  "shoes": "REUSE. Donate if usable; otherwise give to a shoe/textile recycling drive. Not for the wet bin.",
+  "trash": "REJECT WASTE - not recyclable. Put in the general (black/grey) bin for landfill; try to reduce such items."
+}

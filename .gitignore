@@ -1,0 +1,17 @@
+# local agent scratch space and rendered previews
+.freebuff/
+ui_shots/
+
+# the original 400 MB upload bundle
+pbl.zip
+
+# personal files
+WhatsApp Image*.jpeg
+*.pdf
+~$*
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
